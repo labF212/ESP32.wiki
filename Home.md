@@ -1,6 +1,7 @@
 Welcome to the ESP32 wiki!
 
-# How to Install ESP32 on Ubuntu 20.04
+# How to Install ESP32 to Arduino IDE on Ubuntu 20.04
+Source page: https://arduino-er.blogspot.com/2020/06/install-esp32esp8266-to-arduino-ide-on.html
 
 ## Install JDK (OpenJDK) on Ubuntu 20.04 
 Install from Oracle on Ubuntu 20.04
@@ -23,4 +24,5 @@ $ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk-14.0.1/b
 $ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk-14.0.1/bin/java 1 <br>
 $ sudo update-alternatives --config javac <br>
 $ sudo update-alternatives --config java <br>
+
 

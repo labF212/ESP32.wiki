@@ -25,7 +25,7 @@ $ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk-14.0.1/bin
 $ sudo update-alternatives --config javac <br>
 $ sudo update-alternatives --config java <br>
 
-# Install ESP32/ESP8266 to Arduino IDE on Ubuntu 20.04, with setup Pythton & serial
+# Install ESP32/ESP8266 to Arduino IDE on Ubuntu 20.04, with setup Python & serial
 After install JDK (OpenJDK) and Arduino IDE on Ubuntu 20.04, you can add support of ESP32 (or ESP8266).
 
 May be you will be with Python 2 related error of:

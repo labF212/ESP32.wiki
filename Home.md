@@ -3,7 +3,9 @@ Welcome to the ESP32 wiki!
 # How to Install ESP32 on Ubuntu 20.04
 
 ## Install JDK (OpenJDK) on Ubuntu 20.04 
-Install JDK 14.0.1 (from Oracle) on Ubuntu 20.04
+Install from Oracle on Ubuntu 20.04
+
+**Note:** Replace 14.0.1 for the most recent number (example: 14.0.2)
 
 - Visit https://jdk.java.net/ to download latest JDK of Linux/x64, currently openjdk-14.0.1_linux-x64_bin.tar.gz 
 

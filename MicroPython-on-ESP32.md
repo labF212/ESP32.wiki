@@ -26,19 +26,19 @@ Tools > Options... > Interpreter > (or Run > Select interpreter)
 > Select MicroPython (ESP32) from the drop-down list.
 
 Exeample of MicroPython script run on ESP32:
-from machine import Pin
-from time import sleep
-led = Pin(2, Pin.OUT)
-while True:
-  led.value(1)
-  sleep(0.4)
-  led.value(0)
-  sleep(0.4)
-  led.value(1)
-  sleep(0.4)
-  led.value(0)
-  sleep(0.4)
-  led.value(1)
-  sleep(0.4)
-  led.value(0)
-  sleep(2.0)
+from machine import Pin <br>
+from time import sleep <br>
+led = Pin(2, Pin.OUT) <br>
+while True: <br>
+  led.value(1) <br>
+  sleep(0.4) <br>
+  led.value(0) <br>
+  sleep(0.4) <br>
+  led.value(1) <br>
+  sleep(0.4) <br>
+  led.value(0) <br>
+  sleep(0.4) <br>
+  led.value(1) <br>
+  sleep(0.4) <br>
+  led.value(0) <br>
+  sleep(2.0) <br>

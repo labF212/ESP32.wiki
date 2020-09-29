@@ -30,7 +30,7 @@ from machine import Pin <br>
 from time import sleep <br>
 led = Pin(2, Pin.OUT) <br>
 while True: <br>
-  &#09;led.value(1) <br>
+  <&#09> &thinsp; led.value(1) <br>
   sleep(0.4) <br>
   led.value(0) <br>
   sleep(0.4) <br>
